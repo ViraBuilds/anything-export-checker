@@ -55,7 +55,7 @@ This tool checks the structure and contents of your export ZIP only. It cannot r
 
 ## Screenshots
 
-SCREENSHOTS_PLACEHOLDER
+Desktop (1280x1000):  ![Anything Export Checker desktop screenshot](https://api.microlink.io/?url=https%3A%2F%2Fvirabuilds.github.io%2Fanything-export-checker%2F&screenshot=true&meta=false&embed=screenshot.url&viewport.width=1280&viewport.height=1000)  Mobile (390px):  ![Anything Export Checker mobile screenshot](https://api.microlink.io/?url=https%3A%2F%2Fvirabuilds.github.io%2Fanything-export-checker%2F&screenshot=true&meta=false&embed=screenshot.url&viewport.width=390&viewport.height=844)
 
 ## Tech
 
